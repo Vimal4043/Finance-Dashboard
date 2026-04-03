@@ -1,0 +1,67 @@
+export const monthlyData = [
+    { month: "Jan", income: 42000, expense: 26000 },
+    { month: "Feb", income: 46000, expense: 28000 },
+    { month: "Mar", income: 51000, expense: 32000 },
+    { month: "Apr", income: 49000, expense: 30000 },
+    { month: "May", income: 55000, expense: 34000 },
+    { month: "Jun", income: 58000, expense: 36000 },
+];
+
+export const initialTransactions = [
+    {
+        id: 1,
+        title: "Salary Credit",
+        amount: 50000,
+        category: "Salary",
+        type: "Income",
+        date: "2026-04-01",
+    },
+    {
+        id: 2,
+        title: "Freelance Payment",
+        amount: 12000,
+        category: "Freelance",
+        type: "Income",
+        date: "2026-04-03",
+    },
+    {
+        id: 3,
+        title: "House Rent",
+        amount: 18000,
+        category: "Housing",
+        type: "Expense",
+        date: "2026-04-04",
+    },
+    {
+        id: 4,
+        title: "Groceries",
+        amount: 3500,
+        category: "Food",
+        type: "Expense",
+        date: "2026-04-05",
+    },
+    {
+        id: 5,
+        title: "Electricity Bill",
+        amount: 2400,
+        category: "Utilities",
+        type: "Expense",
+        date: "2026-04-06",
+    },
+    {
+        id: 6,
+        title: "Cab & Metro",
+        amount: 1800,
+        category: "Transport",
+        type: "Expense",
+        date: "2026-04-07",
+    },
+    {
+        id: 7,
+        title: "Internet Bill",
+        amount: 1200,
+        category: "Utilities",
+        type: "Expense",
+        date: "2026-04-08",
+    },
+];
